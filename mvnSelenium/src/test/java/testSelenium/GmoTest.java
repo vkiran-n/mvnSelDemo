@@ -175,9 +175,10 @@ public class GmoTest {
 	//Utility Methods
 	private String selectCard() throws Exception {
 		int rnd = (int) (Math.random() * 3);
-		wd.findElement(By.cssSelector("select[name='CardType']>option:nth-child(" + rnd + ")")).click();
-		String selectedCard = we.getDomProperty("value");
+		we=wd.findElement(By.cssSelector("select[name='CardType']>option:nth-child(" + rnd + ")"));
+		String selectedCard=we.getDomAttribute("value");
 		System.out.println("In select card method / Card selected: " + selectedCard);
+		we.click();
 		return selectedCard;
 	}
 }
