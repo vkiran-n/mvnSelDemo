@@ -2,7 +2,7 @@
 <suite parallel="false" name="Suite">
   <test name="Test">
   <parameter name="Browser" value="chrome"></parameter>
-  <parameter name="Headless" value="false"></parameter>
+  <parameter name="Headless" value="true"></parameter>
     <classes>
       <class name="testSelenium.GmoTest"/>
     </classes>
