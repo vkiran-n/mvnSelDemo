@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+  <parameter name="Browser" value="firefox"></parameter>
+  <parameter name="Headless" value="false"></parameter>
+    <classes>
+      <class name="testSelenium.GmoTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
