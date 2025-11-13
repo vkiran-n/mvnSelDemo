@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <suite parallel="false" name="Suite">
   <test name="Test">
-  <parameter name="Browser" value="chrome"></parameter>
+  <parameter name="Browser" value="edge"></parameter>
   <parameter name="Headless" value="true"></parameter>
     <classes>
       <class name="testSelenium.GmoTest"/>
